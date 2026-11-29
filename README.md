@@ -41,11 +41,11 @@ Most modern text-to-speech readers require cloud servers, mandatory accounts, an
 
 | Word-by-Word Highlighting | Offline Voices & Settings | Reading Appearance |
 | :---: | :---: | :---: |
-| ![Reader Highlighting](https://lector.page/assets/screens/01_reader_karaoke.webp) | ![Offline Voices](https://lector.page/assets/screens/02_offline_ai_settings.webp) | ![Reading Appearance](https://lector.page/assets/screens/03_reading_appearance.webp) |
+| ![Reader Highlighting](assets/01_reader_karaoke.webp) | ![Offline Voices](assets/02_offline_ai_settings.webp) | ![Reading Appearance](assets/03_reading_appearance.webp) |
 
 | Personal Library | 212 Free Classics | Lock-Screen Player |
 | :---: | :---: | :---: |
-| ![Library](https://lector.page/assets/screens/04_personal_library.webp) | ![Classics Catalog](https://lector.page/assets/screens/05_classics_catalog.webp) | ![Lock-Screen Controls](https://lector.page/assets/screens/06_lockscreen_audio.webp) |
+| ![Library](assets/04_personal_library.webp) | ![Classics Catalog](assets/05_classics_catalog.webp) | ![Lock-Screen Controls](assets/06_lockscreen_audio.webp) |
 
 ---
 
