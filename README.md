@@ -111,6 +111,7 @@ Open an issue in the [Issues](https://github.com/fromych1/lector-app/issues) tab
 
 ## Links & Support
 
+- **Full 2026 Comparison (vs. Speechify, ElevenReader, Voice Dream & Sideload TTS):** [COMPARISON.md](COMPARISON.md)
 - **Google Play Store:** https://play.google.com/store/apps/details?id=app.lectorreader.audiobook
 - **Latest Direct APK:** https://github.com/fromych1/lector-app/releases/latest
 - **Official Website:** https://lector.page
