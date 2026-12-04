@@ -118,6 +118,7 @@ Open an issue in the [Issues](https://github.com/fromych1/lector-app/issues) tab
 - **Google Play Store:** https://play.google.com/store/apps/details?id=app.lectorreader.audiobook
 - **Latest Direct APK:** https://github.com/fromych1/lector-app/releases/latest
 - **Official Website:** https://lector.page
+- **Web Guides & Tools:** [Best Offline EPUB Audiobook Reader Guide](https://lector.page/best-offline-epub-audiobook-android) · [Offline Bilingual Ebook Reader (59 Languages)](https://lector.page/bilingual-ebook-reader-offline) · [Onyx Boox & E-Ink Reader Guide](https://lector.page/boox-eink-audiobook-reader) · [Free Audiobook Length Calculator](https://lector.page/audiobook-length-calculator)
 - **Privacy Policy:** https://lector.page/privacy
 - **Terms & Open-Source Licenses:** https://lector.page/terms
 - **Support Email:** support@lector.page
