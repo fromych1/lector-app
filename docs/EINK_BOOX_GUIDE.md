@@ -43,4 +43,5 @@ This guide covers the best settings in **Lector (`v1.2.5+`)** for a crisp, zero-
 - **Google Play Store:** https://play.google.com/store/apps/details?id=app.lectorreader.audiobook
 - **Direct APK Releases:** https://github.com/fromych1/lector-app/releases/latest
 - **Full Feature Comparison:** [COMPARISON.md](../COMPARISON.md)
+- **Full Web E-Ink Guide:** https://lector.page/boox-eink-audiobook-reader
 - **Website:** https://lector.page
