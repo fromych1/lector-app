@@ -14,6 +14,17 @@ Lector runs two complementary on-device engines locally through `sherpa-onnx`:
 | **Studio HD** | `Supertonic 3 INT8` (`numSteps = 5`) | `44.1 kHz` | 10 multilingual voices / 10 languages (`EN, ES, DE, FR, PT, IT, PL, TR, UK, RU`) | `~123 MB` shared pack | **`1.06 – 1.20`** on budget SD685; **`< 0.50`** on mid/flagship SoCs | Expressive audiobook narration, multi-voice Radio Drama duets, offline `.m4a` / `.wav` export (`8` steps Max Quality) |
 | **System Fallback** | Android TTS Engine | System | 11 languages | `0 MB` | `< 0.10` | Instant zero-download fallback |
 
+### Cold-Start Time-to-First-Audible-Chunk (TTFA) on Snapdragon 685
+
+Measured on a cold engine start (no warm ONNX session in memory) on Redmi Note 13 (`Snapdragon 685`, 6 GB RAM, Airplane Mode):
+
+| Engine | ONNX Session Load | First Short Chunk (~2.5–3.0s speech) | Total Cold-Start TTFA | Chapter-to-Chapter (Warm Pool) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Piper VITS** (`~18–65 MB`) | `~350 – 500 ms` | `~0.75 – 1.0 s` (`RTF ~0.30`) | **`~1.1 – 1.5 s`** | `~0.75 – 1.0 s` (zero reload) |
+| **Supertonic 3 INT8** (`122.8 MB`, `numSteps=5`) | `~1.2 – 1.8 s` | `~2.0 – 2.7 s` (`RTF ~0.78–1.06`) | **`~3.2 – 4.5 s`** | `~2.0 – 2.7 s` (zero reload) |
+
+*Design takeaway:* Keeping the opening micro-chunk short (`~2.5–3.5s` of speech) lets playback start while chunks 2–3 synthesize ahead in the background worker, and `WarmModelLruPool` keeps the active `OfflineTts` session warm across chapters so session-init cost is paid only once.
+
 ### Key Engineering Lessons from Real Hardware
 
 1. **Why we locked `numSteps = 5` as a hard quality floor for Studio HD:**
