@@ -4,11 +4,15 @@
 
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download%20Lector-414141?logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=app.lectorreader.audiobook)
 [![GitHub Release](https://img.shields.io/github/v/release/fromych1/lector-app?label=Latest%20APK&color=4f46e5)](https://github.com/fromych1/lector-app/releases/latest)
+[![Obtainium Auto-Update](https://img.shields.io/badge/Obtainium-Auto--Update%20APK-6d28d9)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/fromych1/lector-app)
 [![Website](https://img.shields.io/badge/Website-lector.page-4f46e5)](https://lector.page)
 [![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)](https://play.google.com/store/apps/details?id=app.lectorreader.audiobook)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20On--Device-16a34a)](https://lector.page/privacy)
 
 > Official public showcase, benchmarks, direct Play-signed APK releases, and issue tracker for **Lector** (`app.lectorreader.audiobook`).
+
+> **Auto-updates without Google Play (`Onyx Boox`, `Bigme`, `GrapheneOS`):** tap the **Obtainium** badge above to add Lector (`fromych1/lector-app`) and receive automatic Play-signed APK updates in one tap.
+
 
 ---
 
